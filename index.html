@@ -37,6 +37,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@500;700&display=swap">
 <link rel="stylesheet" href="css/site.css">
+<script defer src="https://care.izi-corp.net/izi-analytics.js" data-site="qr51p75532bxt3u3v2z7"></script>
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
@@ -76,7 +77,7 @@
       <a href="#methode">Méthode</a>
       <a href="#faq">FAQ</a>
     </nav>
-    <a class="btn btn-sm btn-light head-cta" href="#contact">Démarrer un projet</a>
+    <a data-izi-event="cta-devis-entete" class="btn btn-sm btn-light head-cta" href="#contact">Démarrer un projet</a>
     <details class="burger">
       <summary aria-label="Ouvrir le menu"><span></span><span></span><span></span></summary>
       <nav class="burger-menu" aria-label="Menu mobile">
@@ -85,7 +86,7 @@
         <a href="#estimateur">Estimateur</a>
         <a href="#methode">Méthode</a>
         <a href="#faq">FAQ</a>
-        <a class="btn" href="#contact">Démarrer un projet</a>
+        <a data-izi-event="cta-devis-hero" class="btn" href="#contact">Démarrer un projet</a>
       </nav>
     </details>
   </div>
@@ -110,7 +111,7 @@
       <p class="hero-lead">Sites web, applications métier, boutiques avec paiement mobile et outils d'IA : IZIcorp construit le numérique qui fait gagner du temps et de l'argent à votre entreprise. Avec nous, <strong>c'est izi.</strong></p>
       <div class="hero-cta">
         <a class="btn btn-glow" href="#estimateur">Estimer mon projet<svg class="ic"><use href="#i-arrow"/></svg></a>
-        <a class="btn btn-wa-ghost" href="https://wa.me/2250544058484?text=Bonjour%20IZIcorp%2C%20je%20vous%20contacte%20depuis%20votre%20site%20pour%20un%20projet." target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>Écrire sur WhatsApp</a>
+        <a data-izi-event="whatsapp-hero" class="btn btn-wa-ghost" href="https://wa.me/2250544058484?text=Bonjour%20IZIcorp%2C%20je%20vous%20contacte%20depuis%20votre%20site%20pour%20un%20projet." target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>Écrire sur WhatsApp</a>
       </div>
       <ul class="hero-proof">
         <li><b>24 h</b> pour un devis ferme</li>
@@ -280,8 +281,8 @@
         <div class="t-row"><span>Estimation</span><span class="t-delai" id="delai">Livraison en 3 semaines</span></div>
         <div class="range" id="range" aria-live="polite">175 000 – 300 000 <small>FCFA</small></div>
         <div class="t-actions">
-          <a class="btn btn-block" id="devisBtn" href="#contact">Recevoir mon devis détaillé<svg class="ic"><use href="#i-arrow"/></svg></a>
-          <a class="btn btn-wa btn-block" id="waEstim" href="https://wa.me/2250544058484" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>Envoyer sur WhatsApp</a>
+          <a data-izi-event="estimateur-devis" class="btn btn-block" id="devisBtn" href="#contact">Recevoir mon devis détaillé<svg class="ic"><use href="#i-arrow"/></svg></a>
+          <a data-izi-event="estimateur-whatsapp" class="btn btn-wa btn-block" id="waEstim" href="https://wa.me/2250544058484" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>Envoyer sur WhatsApp</a>
         </div>
         <p class="disclaimer">Estimation indicative. Le devis ferme suit sous 24 h ouvrées.</p>
       </div>
@@ -366,7 +367,7 @@
         <li><span class="d-ic"><svg class="ic"><use href="#i-mail"/></svg></span><div><small>Email</small><a href="mailto:contact@izi-corp.net">contact@izi-corp.net</a></div></li>
         <li><span class="d-ic"><svg class="ic"><use href="#i-pin"/></svg></span><div><small>Bureaux</small><span>Cocody Angré, Abidjan · Lun–ven, 8 h–18 h</span></div></li>
       </ul>
-      <a class="btn btn-wa" href="https://wa.me/2250544058484?text=Bonjour%20IZIcorp%2C%20je%20vous%20contacte%20depuis%20votre%20site%20pour%20un%20projet." target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>Discuter sur WhatsApp</a>
+      <a data-izi-event="whatsapp-contact" class="btn btn-wa" href="https://wa.me/2250544058484?text=Bonjour%20IZIcorp%2C%20je%20vous%20contacte%20depuis%20votre%20site%20pour%20un%20projet." target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>Discuter sur WhatsApp</a>
     </div>
     <form id="cform" class="cform" novalidate>
       <div class="f2">
@@ -401,7 +402,7 @@
   </div>
 </footer>
 
-<a class="wa-float" href="https://wa.me/2250544058484?text=Bonjour%20IZIcorp%2C%20je%20vous%20contacte%20depuis%20votre%20site." target="_blank" rel="noopener" aria-label="Nous écrire sur WhatsApp"><svg class="ic"><use href="#i-wa"/></svg></a>
+<a data-izi-event="whatsapp-flottant" class="wa-float" href="https://wa.me/2250544058484?text=Bonjour%20IZIcorp%2C%20je%20vous%20contacte%20depuis%20votre%20site." target="_blank" rel="noopener" aria-label="Nous écrire sur WhatsApp"><svg class="ic"><use href="#i-wa"/></svg></a>
 
 <script src="js/site.js" defer></script>
 </body>
