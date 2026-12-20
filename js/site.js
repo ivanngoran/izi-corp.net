@@ -192,7 +192,7 @@ if (typesEl) {
   render();
 }
 
-/* ---------- Formulaire (Web3Forms) ---------- */
+/* ---------- Formulaire (IZI Care) ---------- */
 const form = $("#cform");
 if (form) form.addEventListener("submit", async e => {
   e.preventDefault();
@@ -203,15 +203,15 @@ if (form) form.addEventListener("submit", async e => {
   const f = new FormData(form), mail = String(f.get("email") || "").trim();
   btn.disabled = true; btn.firstChild.textContent = "Envoi en cours…";
   const payload = {
-    access_key: "ee76747f-455c-422e-8bd1-18835ee63442",
-    subject: "Demande de devis — " + (f.get("nom") || "Site IZIcorp"),
-    from_name: "Site IZIcorp", name: String(f.get("nom") || ""),
-    message: "Nom : " + f.get("nom") + "\nTéléphone : " + f.get("tel") + (mail ? "\nEmail : " + mail : "") + "\n\n" + f.get("msg"),
-    botcheck: f.get("botcheck") || ""
+    access_key: "3f50b952e3fa86ec03038263ae31e5eb",
+    nom: String(f.get("nom") || "").trim(),
+    telephone: String(f.get("tel") || "").trim(),
+    message: String(f.get("msg") || "").trim(),
+    _honey: f.get("_honey") || ""
   };
   if (mail) payload.email = mail;
   try {
-    const res = await fetch("https://api.web3forms.com/submit", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(payload) });
+    const res = await fetch("https://care.izi-corp.net/api/v1/forms/submit", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(payload) });
     const data = await res.json();
     if (!data.success) throw new Error(data.message || "refusé");
     form.innerHTML = '<div class="formok"><div class="pay-ok"><svg class="ic"><use href="#i-tick"/></svg></div><h3>Message envoyé</h3><p>Merci ! On vous répond sous 24 h ouvrées avec un prix ferme et un délai écrit.</p></div>';

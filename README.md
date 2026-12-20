@@ -9,7 +9,7 @@ Site statique (HTML/CSS/JS, aucune dépendance), prêt pour GitHub Pages.
 - `assets/img/` : photos ; `assets/og-izicorp.png` : image de partage (1200×630)
 - `CNAME`, `robots.txt`, `sitemap.xml`
 
-Formulaire : Web3Forms (même clé que la v1).
+Formulaire : IZI Care (`POST https://care.izi-corp.net/api/v1/forms/submit`, `access_key` dans `js/site.js`, honeypot `_honey`).
 Suivi d'audience : IZI Care (`izi-analytics.js`, clé du site dans la balise `<script>` de chaque page, sans cookie). Événements nommés par l'attribut `data-izi-event` (boutons WhatsApp, CTA devis, estimateur). Contact : WhatsApp 05 44 05 84 84.
 
 Mise en ligne : remplacer le contenu du dépôt `izi-corp.net` par ce dossier, puis pousser sur `main`.
