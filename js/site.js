@@ -7,7 +7,7 @@ const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const fmt = n => n.toLocaleString("fr-FR").replace(/ /g, " ");
-const WA = "2250544058484";
+const WA = "2250501849191";
 
 /* ---------- Année ---------- */
 const y = $("#year"); if (y) y.textContent = new Date().getFullYear();
@@ -218,7 +218,7 @@ if (form) form.addEventListener("submit", async e => {
   } catch (err) {
     btn.disabled = false; btn.firstChild.textContent = "Envoyer ma demande";
     note.classList.add("err");
-    note.textContent = "L'envoi a échoué. Écrivez-nous sur WhatsApp au 05 44 05 84 84 ou à contact@izi-corp.net.";
+    note.textContent = "L'envoi a échoué. Écrivez-nous sur WhatsApp au +225 05 01 84 91 91 ou à contact@izi-corp.net.";
   }
 });
 })();
