@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 440" width="1024" height="440">
+<rect width="1024" height="440" fill="#CFE0FB"/>
+<path d="M0 440V300L512 60l512 240v140z" fill="#B9D1F8"/>
+<g transform="rotate(-3 512 220)"><rect x="196" y="92" width="632" height="256" rx="24" fill="#fff"/>
+<circle cx="268" cy="166" r="34" fill="#2563EB"/>
+<g font-family="Sora,Segoe UI,Arial,sans-serif"><text x="268" y="175" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">AK</text>
+<text x="322" y="158" font-size="25" font-weight="700" fill="#0B1220">Awa Koné</text><text x="322" y="188" font-size="20" fill="#465B7D">Responsable commerciale</text>
+<rect x="232" y="232" width="560" height="78" rx="16" fill="#E9FBF7" stroke="#14B8A6" stroke-width="2"/>
+<text x="258" y="281" font-size="28" font-weight="700" fill="#0B1220">awa<tspan fill="#0B7C6E">@votre-entreprise.ci</tspan></text></g>
+<circle cx="752" cy="271" r="19" fill="#14B8A6"/><path d="M743 271l7 7 12-14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
