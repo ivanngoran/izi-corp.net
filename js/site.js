@@ -46,7 +46,7 @@ if (mock && !reduce && window.matchMedia("(hover:hover) and (min-width:981px)").
   hero.addEventListener("pointerleave", () => { mock.style.transform = ""; });
 }
 const toast = $("#toast"), toastTxt = $("#toastTxt");
-const notes = ["Rapport du mois résumé par l'IA", "Nouvelle commande #1043 · 27 000 FCFA", "Relance envoyée à 14 clients", "Stock mis à jour automatiquement"];
+const notes = ["Rapport du mois prêt à consulter", "Nouvelle commande #1043 · 27 000 FCFA", "Relance envoyée à 14 clients", "Stock mis à jour automatiquement"];
 if (toast && !reduce) {
   let i = 0;
   setInterval(() => {

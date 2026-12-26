@@ -218,6 +218,31 @@ html.js .reveal.in{opacity:1;transform:none}
 .c-ia .tag{color:var(--mint)}.c-ia .tag .ic{color:#fff}
 .c-ia .chips li{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.22)}
 .c-shop figure,.c-ia figure{aspect-ratio:21/9}
+.c-host{grid-column:1/-1;flex-direction:row}
+.c-host figure{flex:1;aspect-ratio:auto;min-height:320px;position:relative}
+.c-host figure img{position:absolute;inset:0}
+.c-host .card-body{flex:1.15;padding:34px;justify-content:center}
+.c-host .chips{margin-top:4px}
+.more{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--blue-deep);text-decoration:none;align-self:flex-start;padding-block:8px}
+.more .ic{transition:transform .2s var(--ease)}
+@media(hover:hover){.more:hover{text-decoration:underline;text-underline-offset:4px}.more:hover .ic{transform:translateX(3px)}}
+/* conseil */
+.advice{margin-top:18px;padding:34px;border-radius:var(--r-l);background:#E4EDFC;display:grid;grid-template-columns:1.2fr 1fr auto;gap:24px 40px;align-items:center}
+.advice h3{font-size:1.45rem}
+.advice p{color:#3A4E70;margin-top:10px}
+.advice ul,.prod ul{list-style:none;display:grid;gap:10px}
+.advice li,.prod li{display:flex;gap:10px;font-weight:600;line-height:1.4}
+.advice li .ic,.prod li .ic{color:var(--teal-ink);margin-top:.12em}
+/* produits */
+.products{background:var(--surface);border-top:1px solid var(--line)}
+.prod-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.prod{display:flex;flex-direction:column;gap:14px;padding:clamp(24px,3.4vw,40px);border-radius:var(--r-l);border:1px solid var(--line);background:var(--bg);min-width:0}
+.prod-logo{height:64px;width:auto;align-self:flex-start}
+.prod h3{font-size:clamp(1.7rem,2.6vw,2.2rem)}
+.prod p{color:var(--muted)}
+.prod .prod-lead{color:var(--ink);font-weight:700;font-size:1.2rem;line-height:1.35}
+.prod ul{margin-top:6px}
+.prod-cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:auto;padding-top:14px}
 @media(max-width:1020px){
   .bento{grid-template-columns:1fr 1fr}
   .c-app{grid-column:1/-1;grid-row:auto;flex-direction:column}
@@ -225,7 +250,9 @@ html.js .reveal.in{opacity:1;transform:none}
   .c-app .card-body{padding:26px}
   .c-web,.c-mob{grid-column:span 1}
   .c-shop,.c-ia{grid-column:1/-1}
+  .advice{grid-template-columns:1fr 1fr}.advice .btn{justify-self:start}
 }
+@media(max-width:760px){.c-host{flex-direction:column}.c-host figure{flex:none;min-height:0;aspect-ratio:16/9}.c-host .card-body{padding:26px}.advice{grid-template-columns:1fr;padding:26px}.prod-grid{grid-template-columns:1fr}}
 @media(max-width:640px){.bento{grid-template-columns:1fr}.c-web,.c-mob{grid-column:1/-1}.c-shop figure,.c-ia figure{aspect-ratio:16/9}}
 
 /* avant / après */
